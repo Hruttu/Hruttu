@@ -45,7 +45,7 @@ I specialize in data extraction, processing, and database optimization, with a d
 *   🎓 **Degree:** B.E. in Computer Science Engineering (7th Sem) | *CPI in Diploma: 8.27*
 *   📍 **Location:** Gujarat, India
 *   💼 **Current Goal:** Seeking a **6-Month Technical Internship Opportunity** in Data Engineering, Python Automation, or Database Administration,Data Analyst,Business Analyst, Qa analyst.
-*   📄 **College Status:** Official college **No Objection Certificate (NOC)** / Recommendation Letter is fully prepared and ready to submit.
+
 
 ---
 
